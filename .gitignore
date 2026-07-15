@@ -1,0 +1,22 @@
+# Build artifacts
+obj/
+bin/
+
+# Dependency files
+*.d
+
+# Object files
+*.o
+
+# Executables
+*.exe
+*.out
+client_app
+name_server
+storage_server
+
+# Logs and runtime data
+*.log
+files/
+.checkpoints/
+.metadata
