@@ -1,4 +1,4 @@
-# Distributed Document System (DDS)
+# Distributed File System (DFS)
 
 A high-performance, fault-tolerant distributed file system implemented in C, designed for collaborative document editing and reliable storage.
 
